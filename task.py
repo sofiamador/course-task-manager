@@ -10,6 +10,7 @@ def show_tasks(tasks):
 def main() :
     tasks = ["Read the lesson notes", "Practice Python"]
     show_tasks(tasks)
+    print("new line")
 
 
 if __name__ == "__main__":
